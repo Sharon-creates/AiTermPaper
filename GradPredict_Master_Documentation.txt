@@ -1,0 +1,44 @@
+GRADPREDICT: STUDENT GRADE ANALYTICS & PREDICTION
+=================================================
+
+1. PROJECT OVERVIEW
+-------------------
+GradPredict is a web application designed for university students (Levels 200–500) to track academic performance. It uses machine learning to predict graduation outcomes (e.g., First Class, 2:1) and detect academic risks early, helping students stay on track.
+
+2. CORE FEATURES
+----------------
+- SECURE LOGIN: Register and sign in using your Matric Number.
+- DASHBOARD: A quick look at your current CGPA and academic risk level.
+- UPLOAD RESULTS: Add your course codes, units, and grades semester by semester.
+- ML ANALYSIS: View trends and patterns in your grades over time.
+- GRADUATION PREDICTION: Forecasts your final graduation class with a confidence score.
+- RISK DETECTION: Identifies potential academic struggles and offers supportive advice.
+- REPORTS: Download a full summary of your performance as a PDF.
+
+3. DESIGN PHILOSOPHY
+--------------------
+- COLOR THEME: Soothing Emerald, Teal, and Green tones to keep the experience calm.
+- TONE: Encouraging and supportive language—never judgmental.
+- LAYOUT: Clean, minimal design with an easy-to-use sidebar.
+
+4. STYLE GUIDE (DESIGN SYSTEM)
+------------------------------
+- PRIMARY COLOR: Emerald-600 (#059669) for main buttons and actions.
+- GRADIENT: A beautiful flow from Emerald to Green for the main "Hero" cards.
+- ICONS: Uses "Lucide React" icons (e.g., Home, Target, Brain, Award).
+- STATUS INDICATORS:
+  * Low Risk: Green
+  * Moderate Risk: Yellow
+  * High Risk: Red
+- TYPOGRAPHY: Uses the "Inter" font, focusing on clarity and readability.
+
+5. TECHNICAL SETUP
+------------------
+- FRAMEWORK: React + TypeScript (modern, fast, and reliable).
+- STYLING: Tailwind CSS v4 (flexible and clean design).
+- STORAGE: All data is saved on your device (localStorage); no external database required.
+- ICONS: Lucide React library.
+
+6. USER FLOW
+------------
+Start (Login) -> Check Dashboard -> Upload Academic Results -> View Analysis -> See Predictions -> Check Risk Status -> Generate Report.

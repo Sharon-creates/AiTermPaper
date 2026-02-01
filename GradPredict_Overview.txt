@@ -1,0 +1,26 @@
+GradPredict: Student Academic Performance & Prediction Tool
+
+OVERVIEW
+GradPredict is a web application for university students (200L to 500L) to track academic results. It uses simulated machine learning to predict graduation classes and identify academic risks.
+
+CORE FEATURES
+- Authentication: Secure login/signup using matric numbers.
+- Dashboard: Overview of CGPA, risk status, and quick actions.
+- Result Management: Upload and update courses for levels 200-500.
+- ML Prediction: Forecasts final graduation class (e.g., First Class, 2:1) with confidence scores.
+- Risk Detection: Analyzes trends to classify academic risk (Low/Moderate/High) with supportive advice.
+- Reports: Comprehensive summaries available for analysis.
+
+DESIGN & UI
+- Theme: Soothing emerald, teal, and green tones.
+- Tone: Encouraging, non-judgmental, and supportive.
+- Layout: Clean, minimal, and mobile-friendly sidebar navigation.
+
+TECHNICAL STACK
+- Frontend: React (TypeScript) + Vite
+- Styling: Tailwind CSS v4
+- Icons: Lucide React
+- Storage: LocalStorage (No backend required)
+
+USER FLOW
+Login -> Dashboard -> Upload Results -> ML Analysis -> Graduation Prediction -> Risk Assessment -> Reports
